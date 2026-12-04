@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+creds/
+out/
+server.txt
+*.tar.gz
+*.log
